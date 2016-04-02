@@ -16,7 +16,8 @@ The purpose is to introduce an alternative way to switch engine configuration (p
 
 
 CFG Example:
-`MODULE
+
+        `MODULE
 	{
 		name = GTI_EngineClassSwitch
 		
