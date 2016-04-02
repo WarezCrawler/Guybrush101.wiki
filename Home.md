@@ -9,7 +9,7 @@ The purpose is to introduce an alternative way to switch engine configuration (p
 - Availability (Flight, Editor)
 - Propellants, Ratios, IgnoreForISP, DrawGauge
 - Custom naming of Engine configuration
-	- Set Engine Type [LiquidFuel, Nuclear, SolidBooster, Turbine, MonoProp, ScramJet, Electric, Generic, Piston]
+- Set Engine Type [LiquidFuel, Nuclear, SolidBooster, Turbine, MonoProp, ScramJet, Electric, Generic, Piston]
 - Thrust
 - Heat production
 - Curves: atmosphereCurve, velCurve, atmCurve
@@ -17,7 +17,7 @@ The purpose is to introduce an alternative way to switch engine configuration (p
 
 CFG Example:
 
-        `MODULE
+	`MODULE
 	{
 		name = GTI_EngineClassSwitch
 		
