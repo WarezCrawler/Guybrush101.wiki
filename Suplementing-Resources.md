@@ -7,6 +7,7 @@ Description of [UI_CHOOSEOPTION]
 http://forum.kerbalspaceprogram.com/index.php?/topic/135891-ui_chooseoption-oddities-when-displaying-long-names/
 
 Confignode
+
 https://anatid.github.io/XML-Documentation-for-the-KSP-API/class_config_node_1_1_config_node_list.html
 
 http://forum.kerbalspaceprogram.com/index.php?/topic/135917-confignode-editing/
