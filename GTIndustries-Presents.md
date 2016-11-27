@@ -1,0 +1,7 @@
+Welcome to the wiki of "**G**uybrush **T**hreepwood **I**ndustries"
+
+Content
+- GTI Multi Mode Engines
+- GTI Multi Mode Intakes
+- Suplementing Resources
+ - A bunch of links to resources that have helped me code my mod
