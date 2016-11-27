@@ -6,6 +6,9 @@ It's not necessarily well structured, but it does hold some calculations which h
 Description of [UI_CHOOSEOPTION]
 http://forum.kerbalspaceprogram.com/index.php?/topic/135891-ui_chooseoption-oddities-when-displaying-long-names/
 
+Handling effects in MultiMode Engines (applies to stock the same way)
+http://forum.kerbalspaceprogram.com/index.php?/topic/152335-solved-engine-switching-animations/
+
 Confignode
 
 https://anatid.github.io/XML-Documentation-for-the-KSP-API/class_config_node_1_1_config_node_list.html
