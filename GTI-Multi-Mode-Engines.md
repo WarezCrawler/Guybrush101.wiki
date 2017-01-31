@@ -53,6 +53,9 @@ The purpose is to introduce a Multi Mode Engine module, which can handle more th
 
 **Curves are added as if it was a moduleEngine module. It is important the if the are two modes then if a curve is used, then the number of that curve is the same, namely two.
 **This means that e.g. atmosphereCurve would be there twice in a row. When switching modes the curve will be replaced in the moduleEngine.
+
 **atmosphereCurve{}**
+
 **velCurve{}**
+
 **atmCurve{}**
