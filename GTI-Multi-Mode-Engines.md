@@ -15,8 +15,8 @@ The purpose is to introduce a Multi Mode Engine module, which can handle more th
 
 Field description:
 	
-"GTI_MultiModeEngine"
-name = GTI_MultiModeEngine		**The name of the module is always needed
+### "GTI_MultiModeEngine"
+**name = GTI_MultiModeEngine**		**The name of the module is always needed
 messagePosition = UPPER_RIGHT		**This changes where in screen the message is put : Default = UPPER_CENTER
 availableInFlight = false		** Set if it is available in flight : Default = true
 availableInEditor = true		** Set if it is available in VAB: Default = true
