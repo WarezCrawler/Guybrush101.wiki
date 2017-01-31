@@ -1,5 +1,3 @@
-# KSP plugin GTI Multi Mode Engines FX
-
 The purpose is to introduce a Multi Mode Engine module, which can handle more than two configurations.
 
 ###Features:
