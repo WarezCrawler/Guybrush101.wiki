@@ -1,8 +1,7 @@
 The "onThrottleChange" event is fired when the inflight global throttle is changed.
 
 ### Example on have to subscribe to the event:
-`
-public void onStart()
+`public void onStart()
 {
 	onThrottleChangeEvent = GameEvents.FindEvent<EventVoid>("onThrottleChange");
 
@@ -10,15 +9,14 @@ public void onStart()
 	{
 		onThrottleChangeEvent.Add(myMethod);
 	}
-}
+}`
 
-private void myMethod()
+`private void myMethod()
 {
 	//Some method to run when the throttle changes
-}
+}`
 
-private void OnDestroy()
+`private void OnDestroy()
 {
 	if (onThrottleChangeEvent != null) onThrottleChangeEvent.Remove(EventDebugger);
-}
-`
+}`
