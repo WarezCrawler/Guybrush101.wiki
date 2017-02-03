@@ -1,5 +1,6 @@
 The "onThrottleChange" event is fired when the inflight global throttle is changed.
 
+It is very important to remove any reference to the event in the onDestroy() method to avoid memory leaking.
 
 
 ***
