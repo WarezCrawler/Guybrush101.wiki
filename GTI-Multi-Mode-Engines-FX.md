@@ -15,6 +15,4 @@ CFG Example: Four engine modes, all available in flight
 		
 		availableInFlight = true
 		availableInEditor = true
-		
-		debugMode = false
 	}`
