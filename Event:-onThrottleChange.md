@@ -7,25 +7,25 @@ It is very important to remove any reference to the event in the onDestroy() met
 
 ### Example on have to subscribe to the event:
 
-public void onStart() 
-{
-
-	onThrottleChangeEvent = GameEvents.FindEvent<EventVoid>("onThrottleChange");
-	if (onThrottleChangeEvent != null)
+	public void onStart() 
 	{
-		onThrottleChangeEvent.Add(myMethod);
+
+		onThrottleChangeEvent = GameEvents.FindEvent<EventVoid>("onThrottleChange");
+		if (onThrottleChangeEvent != null)
+		{
+			onThrottleChangeEvent.Add(myMethod);
+		}
 	}
-}
 
-private void myMethod()
-{
-	//Some method to run when the throttle changes
-}
+	private void myMethod()
+	{
+		//Some method to run when the throttle changes
+	}
 
-private void OnDestroy()
-{
+	private void OnDestroy()
+	{
 
-	if (onThrottleChangeEvent != null) onThrottleChangeEvent.Remove(myMethod);
-}
+		if (onThrottleChangeEvent != null) onThrottleChangeEvent.Remove(myMethod);
+	}
 ***
 
