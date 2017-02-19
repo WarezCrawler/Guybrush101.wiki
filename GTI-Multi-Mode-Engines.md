@@ -59,3 +59,64 @@ The purpose is to introduce a Multi Mode Engine module, which can handle more th
 **velCurve{}**
 
 **atmCurve{}**
+
+
+**Example**
+
+	@PART[engineLargeSkipper]
+	{
+		@description = The smaller sibling of the Mainsail, the Skipper's power rivals that of... large cities. Combining high thrust with reasonable efficiency, this engine excels when used as a mid-stage booster. This upgraded version also feature a liftoff version, which uses intakeair instead of oxidizer. This is much more efficient, but also only works inside the atmosphere.
+
+		MODULE
+		{
+			name = GTI_MultiModeEngine
+			
+			messagePosition = UPPER_RIGHT
+			availableInFlight = true
+			availableInEditor = true
+			
+			GUIengineModeNames = Liquid Fuel & Oxidizer;Liquid Fuel & Intake Oxygen
+			//EngineTypes =
+			
+			propellantNames = LiquidFuel,Oxidizer;LiquidFuel,Oxidizer
+			propellantRatios = 0.9,1.1;0.9,1.1
+			propIgnoreForISP = False,False;False,False
+			propDrawGauge = True,True;True,True
+			resourceFlowMode = STAGE_STACK_FLOW_BALANCE,STAGE_STACK_FLOW_BALANCE;STAGE_STACK_FLOW_BALANCE,STAGE_STACK_FLOW_BALANCE
+
+			useEngineResponseTime = false;false
+			//engineAccelerationSpeed = 
+			//engineDecelerationSpeed = 
+			
+			//atmChangeFlows =
+			useVelCurves = False;False
+			useAtmCurves = False;False
+			useGTIthrottleISPCurves = true;true
+
+			maxThrust = 650;700
+			heatProduction = 350;600
+			
+			atmosphereCurve
+			{
+				key = 0 320
+				key = 1 280
+				key = 6 0.001
+			}
+			atmosphereCurve
+			{
+				key = 0 320
+				key = 1 280
+				key = 6 0.001
+			}
+			throttleISPCurve
+			{
+				key = 0 3
+				key = 1 1
+			}
+			throttleISPCurve
+			{
+				key = 0 2
+				key = 1 1
+			}
+		}
+	}
