@@ -102,8 +102,8 @@ The purpose is to introduce a Multi Mode Engine module, which can handle more th
 			
 			atmosphereCurve
 			{
-				key = 0 320
-				key = 1 280
+				key = 0 280
+				key = 1 100
 				key = 6 0.001
 			}
 			atmosphereCurve
