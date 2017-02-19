@@ -1,6 +1,8 @@
 Welcome to the wiki of "**G**uybrush **T**hreepwood **I**ndustries"
 
 Content
+- Global GTI Configurations
+- Event: onThrottleChange
 - GTI Multi Mode Engines
 - GTI Multi Mode Intakes
 - Suplementing Resources
