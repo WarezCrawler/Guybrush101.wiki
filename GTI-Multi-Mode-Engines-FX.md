@@ -7,7 +7,7 @@ The purpose is to introduce a Multi Mode Engine module, which can handle more th
 
 CFG Example: Four engine modes, all available in flight
 
-	`MODULE
+	MODULE
 	{
 		name = GTI_MultiModeEngine
 		engineID = AirBreathing;AtmBreathing;ClosedCycle;ClosedCycleDarkGoo
@@ -15,4 +15,4 @@ CFG Example: Four engine modes, all available in flight
 		
 		availableInFlight = true
 		availableInEditor = true
-	}`
+	}
